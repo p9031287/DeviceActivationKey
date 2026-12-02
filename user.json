@@ -435,7 +435,7 @@
     "device_id": "03dceae62d2ea777",
     "key": "Ghwhakp",
     "expirydate": "25-08-2099",
-    "Allowoffline": true
+    "Allowoffline": false
   },
   {
     "device_id": "941ee3994aec10e9",
