@@ -441,7 +441,7 @@
     "device_id": "941ee3994aec10e9",
     "key": "amir",
     "expirydate": "25-08-2099",
-    "Allowoffline": true
+    "Allowoffline": false
   },
   {
     "device_id": "099377a71afa306a",
