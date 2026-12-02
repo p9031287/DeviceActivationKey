@@ -453,6 +453,6 @@
     "device_id": "cba2052975268ce2",
     "key": "zabih",
     "expirydate": "25-08-2099",
-    "Allowoffline": true
+    "Allowoffline": false
   }
 ]
