@@ -3,7 +3,7 @@
     "device_id": "c340549b1f330965",
     "key": "Me",
     "expirydate": "31-12-2099",
-    "Allowoffline": false
+    "Allowoffline": true
   },
   {
     "device_id": "b7ae15fb7f238fc5",
