@@ -417,7 +417,7 @@
     "device_id": "2d448a4824b33977",
     "key": "Ehsan",
     "expirydate": "25-08-2099",
-    "Allowoffline": true
+    "Allowoffline": false
   },
   {
     "device_id": "1d305f4f8dffa3fd",
