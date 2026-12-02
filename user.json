@@ -411,7 +411,7 @@
     "device_id": "81bf64be5d44247e",
     "key": "ElvaTest",
     "expirydate": "25-08-2099",
-    "Allowoffline": true
+    "Allowoffline": false
   },
   {
     "device_id": "2d448a4824b33977",
