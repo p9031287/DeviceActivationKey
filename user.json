@@ -423,7 +423,7 @@
     "device_id": "1d305f4f8dffa3fd",
     "key": "aminsprzz26",
     "expirydate": "25-08-2099",
-    "Allowoffline": true
+    "Allowoffline": false
   },
   {
     "device_id": "b3728c16ce794406",
