@@ -447,7 +447,7 @@
     "device_id": "099377a71afa306a",
     "key": "Taha void",
     "expirydate": "28-02-2027",
-    "Allowoffline": true
+    "Allowoffline": false
   },
   {
     "device_id": "cba2052975268ce2",
