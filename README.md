@@ -1,1 +1,1 @@
-Security : crack is mother JENDEHhhhh
+Security Mode Activated
