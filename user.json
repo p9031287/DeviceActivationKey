@@ -454,5 +454,11 @@
     "key": "Hry_87",
     "expirydate": "03-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "d8034c960237e841",
+    "key": "Kian",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
   }
 ]
