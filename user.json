@@ -460,5 +460,11 @@
     "key": "Kian",
     "expirydate": "31-12-2099",
     "Allowoffline": false
+  },
+  {
+    "device_id": "fff057ddb2ff9608",
+    "key": "REZAXMUN",
+    "expirydate": "31-12-2099",
+    "Allowoffline": false
   }
 ]
