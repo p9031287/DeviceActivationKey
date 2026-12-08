@@ -10,5 +10,11 @@
     "key": "REZAXMUN",
     "expirydate": "08-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "4f355059a23940f1",
+    "key": "Hry_87",
+    "expirydate": "08-03-2027",
+    "Allowoffline": false
   }
 ]
