@@ -4,5 +4,11 @@
     "key": "Kian",
     "expirydate": "07-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "fff057ddb2ff9608",
+    "key": "REZAXMUN",
+    "expirydate": "08-03-2027",
+    "Allowoffline": false
   }
 ]
