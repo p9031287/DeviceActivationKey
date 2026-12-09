@@ -34,5 +34,11 @@
     "key": "Taha void",
     "expirydate": "08-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "d5aea4c0d7ad1796",
+    "key": "aref",
+    "expirydate": "09-03-2027",
+    "Allowoffline": false
   }
 ]
