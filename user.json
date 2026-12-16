@@ -46,5 +46,11 @@
     "key": "HHooss",
     "expirydate": "31-12-2099",
     "Allowoffline": false
+  },
+  {
+    "device_id": "036f42d54b2aa35e",
+    "key": "Adrian",
+    "expirydate": "16-03-2027",
+    "Allowoffline": false
   }
 ]
