@@ -58,5 +58,11 @@
     "key": "AlBanana",
     "expirydate": "16-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "f8d6ba46fae70be2",
+    "key": "BENi_2020",
+    "expirydate": "16-03-2027",
+    "Allowoffline": false
   }
 ]
