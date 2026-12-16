@@ -64,5 +64,11 @@
     "key": "BENi_2020",
     "expirydate": "16-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "b3728c16ce794406",
+    "key": "ESCOBAR",
+    "expirydate": "16-03-2027",
+    "Allowoffline": false
   }
 ]
