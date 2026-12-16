@@ -52,5 +52,11 @@
     "key": "Adrian",
     "expirydate": "16-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "8ad2986a8c1c0477",
+    "key": "AlBanana",
+    "expirydate": "16-03-2027",
+    "Allowoffline": false
   }
 ]
