@@ -106,5 +106,11 @@
     "key": "taha",
     "expirydate": "17-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "7f1fc2e1279aad67",
+    "key": "sina1771",
+    "expirydate": "17-03-2027",
+    "Allowoffline": false
   }
 ]
