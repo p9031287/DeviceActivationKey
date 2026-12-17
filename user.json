@@ -70,5 +70,11 @@
     "key": "ESCOBAR",
     "expirydate": "16-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "7c4a7b58674f85da",
+    "key": "Amir1389",
+    "expirydate": "17-03-2027",
+    "Allowoffline": false
   }
 ]
