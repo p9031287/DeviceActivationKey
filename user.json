@@ -88,5 +88,11 @@
     "key": "Farhad",
     "expirydate": "17-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "7a891c18c08d8605",
+    "key": "artin00",
+    "expirydate": "17-03-2027",
+    "Allowoffline": false
   }
 ]
