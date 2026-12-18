@@ -118,5 +118,11 @@
     "key": "Arian.",
     "expirydate": "18-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "c7ac3afd13d71fa2",
+    "key": "doldol",
+    "expirydate": "18-03-2027",
+    "Allowoffline": false
   }
 ]
