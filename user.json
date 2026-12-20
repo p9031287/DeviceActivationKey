@@ -142,5 +142,11 @@
     "key": "salimy085",
     "expirydate": "21-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "e1a00fdd519fc907",
+    "key": "ALIZ",
+    "expirydate": "21-03-2027",
+    "Allowoffline": false
   }
 ]
