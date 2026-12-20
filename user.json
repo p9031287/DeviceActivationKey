@@ -136,5 +136,11 @@
     "key": "mahdi1387",
     "expirydate": "20-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "b7ae15fb7f238fc5",
+    "key": "HamidrezaAlizadeh",
+    "expirydate": "20-03-2027",
+    "Allowoffline": false
   }
 ]
