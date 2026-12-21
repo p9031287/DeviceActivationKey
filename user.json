@@ -148,5 +148,11 @@
     "key": "ALIZ",
     "expirydate": "21-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "141d5237f61d5dad",
+    "key": "Ritardedloser",
+    "expirydate": "21-03-2027",
+    "Allowoffline": false
   }
 ]
