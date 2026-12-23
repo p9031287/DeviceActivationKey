@@ -160,5 +160,11 @@
     "key": "Amin_byuki",
     "expirydate": "23-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "bedf5ea90eed2ddb",
+    "key": "mamadali",
+    "expirydate": "23-03-2027",
+    "Allowoffline": false
   }
 ]
