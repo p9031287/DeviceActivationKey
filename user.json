@@ -166,5 +166,11 @@
     "key": "mamadali",
     "expirydate": "23-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "4569de339feb0277",
+    "key": "amir",
+    "expirydate": "23-03-2027",
+    "Allowoffline": false
   }
 ]
