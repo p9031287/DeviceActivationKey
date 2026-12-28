@@ -172,5 +172,11 @@
     "key": "amir",
     "expirydate": "23-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "bbe83b93c26a0fd7",
+    "key": "ChiaArmand",
+    "expirydate": "28-03-2027",
+    "Allowoffline": false
   }
 ]
