@@ -178,5 +178,11 @@
     "key": "ChiaArmand",
     "expirydate": "28-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "f75fae02cedf0fbe",
+    "key": "abol",
+    "expirydate": "28-03-2027",
+    "Allowoffline": false
   }
 ]
