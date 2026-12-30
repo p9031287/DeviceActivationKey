@@ -184,5 +184,11 @@
     "key": "abol",
     "expirydate": "28-03-2027",
     "Allowoffline": false
+  },
+  {
+    "device_id": "263885a179a7bf02",
+    "key": "HAJ_TAHA110",
+    "expirydate": "31-03-2027",
+    "Allowoffline": false
   }
 ]
